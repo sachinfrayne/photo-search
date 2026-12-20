@@ -179,7 +179,7 @@ cut-off settings when tuning.
 
 ## Licence
 
-PhotoSearch's own code is licensed under the [Apache License 2.0](LICENSE).
+PhotoSearch's own code is licensed under the [MIT License](LICENSE).
 Bundled third-party components keep their own licences; see
 `packaging/THIRD_PARTY_NOTICES.txt`.
 
